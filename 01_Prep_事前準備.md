@@ -1,0 +1,49 @@
+# Prep（事前準備）：
+
+### 1. Install Visual Studio Code and Git.  
+ Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。
+> - [Visual Studio Code](https://code.visualstudio.com/)
+> - [Git](https://git-scm.com/download/win)   
+
+
+### 2. Clone the tilty-bot GitHub repository
+ Clone the tilty-bot repo: [Tilty-bot repo](https://github.com/imandel/tiltybot).  
+ 下記の手順で、[Tiltybotのリポジトリ](https://github.com/imandel/tiltybot)をクローンする。
+> 1. クローン先(任意)の場所で右クリックからGit Bashを立ち上げる. 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitBashHere.png" width="600">
+
+> 2. 下記コマンドを入力しクローンを実行する（ctrl+Cが効かない場合は右クリックからメニューを表示して貼り付けを選択） 
+> `git clone https://github.com/imandel/tiltybot.git`
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitClone.png" width="600">
+
+
+### 3. Install PlatformIO on Visual Studio Code
+> 1. Search PlatformIO on VSCode and then install it.    
+`View -> Extension -> PlatformIO`  
+PlatformIOをVisual Studio Code 上でインストールする。
+「View（※1）」→「Extension」→　PlatformIO　で検索し、インストールする。  
+ <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image11.png" width="500">
+
+2. Hit the ant icon![The ant icon](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image5.png) on the left middle for initializing the platform
+It might take a while. Need to wait until it finishes on the right bottom. 
+インストール後、蟻マーク![The ant icon](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image5.png) （※2）を押してPlatformIOの初期設定を行う。少し時間がかかるが、右下にFinishと表示されるまで待つ。  
+※3の状態は初期設定中  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image14.png" width="500">  
+
+3. Hit the “Reload now” from right bottom
+”Reload now”　と書かれているボタンを押してリロードする。
+
+### 4. Build the project
+1. Open tilty-bot repo.   
+The ant icon -> Quick access -> Open -> Select the tilty-bot Repo. 
+蟻マークを押してPlatformIO を開き、Quick accessから「Open」を押してローカルにクローンしたTiltybotのレポジトリを取り込む。
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image12.png" width="600">　　
+
+2. Hit the First icon (Files) and then select Platformio.ini file. 
+左端タブの1番上のファイルアイコン（※３）をから、tiltybot-mainの中にあるplatformio.iniを選択する。（※４）
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image10.png" width="600">   
+
+3. Build the project
+Hit the build button and build it.
+ビルドボタン(一番下の✓マーク)を押し、ビルドを開始する（※５）
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image15.png" width="900">
